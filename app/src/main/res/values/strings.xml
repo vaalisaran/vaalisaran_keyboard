@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vaalisaran Keyboard</string>
+    <string name="ime_name">Vaalisaran Keyboard</string>
+    <string name="subtype_en_us">English (Vaalisaran)</string>
+    <string name="subtype_ta_in">Tamil (தமிழ் - Vaalisaran)</string>
+</resources>
